@@ -1,25 +1,40 @@
-## Hi there 👋
+# Olá! Eu sou a Mirele Santos 👋
 
-Me chamo Mirele Santos, sou uma programadora Front-End rumo ao FullStack.
-<br>
-<br>
-Atualmente trabalho com:
-<br>
-<br>
-- <img alt="html-icon" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-- <img alt="css-icon" src="https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white)">
-- <img alt="javascript-icon" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-- <img alt="react-icon" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-<br>
-<br>
-Fale Comigo:
-<br>
-<br>
-<a href="https://www.instagram.com/mirelesantos.s?igsh=Mmp6aXZhdjVzZGRo">
-<img alt="intagram-icon" align="left" width=30px src="https://cdn-icons-png.flaticon.com/512/4922/4922972.png">
-</a>                
-<a href="www.linkedin.com/in/mirele-santos">
-<img alt="linkedin-icon" align="left" width=30px src="https://icon-library.com/images/white-linkedin-icon-png/white-linkedin-icon-png-16.jpg">
-</a>
+🎓 Estudante de Engenharia de Software  
+💻 Desenvolvedora em formação, com foco em Desenvolvimento Full-stack.  
+🔐 Interesse em Cibersegurança e Segurança da Informação.  
+⚙️ Explorando automação de processos e integração de sistemas.
 
+## Sobre mim
 
+Sou estudante de Engenharia de Software e desenvolvedora em formação. Tenho experiência prática em projetos pessoais e acadêmicos, buscando transformar conhecimentos técnicos em soluções funcionais.
+
+Atualmente, estou aprofundando meus conhecimentos em desenvolvimento web, aplicações mobile, integração de APIs, bancos de dados e automação de processos.
+
+Também possuo certificação Cisco CCST Cybersecurity e interesse em ampliar meus conhecimentos na área de segurança da informação.
+
+## Tecnologias e ferramentas
+
+**Desenvolvimento:**  
+HTML, CSS, JavaScript, TypeScript, React e React Native.
+
+**Banco de dados e integrações:**  
+Supabase, APIs REST e integrações de sistemas.
+
+**Ferramentas e automação:**  
+Git, GitHub, Docker, n8n e Visual Studio Code.
+
+## Projetos em destaque
+
+- **ZapOrganiza:** sistema de gestão para pequenos negócios, desenvolvido com React, TypeScript e Supabase.
+- **Avaliação de Serviços:** aplicativo mobile desenvolvido com React Native, Expo e TypeScript.
+- **Amor & Patas:** landing page responsiva desenvolvida com HTML, CSS e JavaScript.
+
+## Certificações
+
+- Cisco Certified Support Technician (CCST) Cybersecurity.
+- Formação em Cibersegurança — Junior Achievement / Cisco Networking Academy.
+
+## Vamos nos conectar?
+
+[LinkedIn](https://www.linkedin.com/in/mirele-santos/) • [GitHub](https://github.com/mirelesantossilva-468)
