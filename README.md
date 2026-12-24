@@ -26,7 +26,7 @@ Git, GitHub, Docker, n8n e Visual Studio Code.
 
 ## Projetos em destaque
 
-- **ZapOrganiza:** sistema de gestão para pequenos negócios, desenvolvido com React, TypeScript e Supabase.
+- **Landing-pages:** página responsiva com foco em conversão, desenvolvida com HTML, CSS e JavaScript.
 - **Avaliação de Serviços:** aplicativo mobile desenvolvido com React Native, Expo e TypeScript.
 - **Amor & Patas:** landing page responsiva desenvolvida com HTML, CSS e JavaScript.
 
